@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Змейка | Классическая игра</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="game-nav">
+            <a href="index.html" class="active">🐍 ЗМЕЙКА</a>
+            <a href="game.html">🏃‍♂️ ПАРКУР</a>
+            <a href="star.html">🚀 ЗВЁЗДНЫЕ ВОЙНЫ</a>
+        </div>
+
+        <div class="game-panel">
+            <canvas id="snakeCanvas" width="500" height="500"></canvas>
+            
+            <div class="info-bar">
+                <div class="score-box">
+                    <span>🍎 СЧЁТ</span> 
+                    <span id="scoreValue">0</span>
+                </div>
+                <div class="best-box">
+                    <span>🏆 РЕКОРД</span> 
+                    <span id="bestValue">0</span>
+                </div>
+            </div>
+            
+            <div class="controls">
+                <button id="restartButton">🔄 НОВАЯ ИГРА</button>
+            </div>
+            
+            <div class="status" id="gameStatusText">
+                ▲ ▼ ◀ ▶  |  пробел — пауза
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

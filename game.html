@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Паркур: Бесконечный бег | Вопрос в начале</title>
+    <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="game-nav">
+            <a href="index.html">🐍 ЗМЕЙКА</a>
+            <a href="game.html" class="active">🏃‍♂️ ПАРКУР</a>
+            <a href="star.html">🚀 ЗВЁЗДНЫЕ ВОЙНЫ</a>
+        </div>
+
+        <div id="questionOverlay" class="overlay">
+            <div class="question-box">
+                <h2>❓ Кто вы?</h2>
+                <input type="text" id="answerInput" placeholder="Введите имя..." autocomplete="off">
+                <button id="submitAnswer">Продолжить</button>
+                <div id="questionHint" class="hint"></div>
+            </div>
+        </div>
+
+        <div class="game-panel">
+            <canvas id="gameCanvas" width="800" height="400"></canvas>
+            
+            <div class="info-bar">
+                <div class="score-box"><span>🏃‍♂️ СЧЁТ</span> <span id="scoreValue">0</span></div>
+                <div class="best-box"><span>🏆 РЕКОРД</span> <span id="bestValue">0</span></div>
+                <div class="difficulty-box" id="difficultyTag">⭐ НОРМАЛЬНЫЙ</div>
+            </div>
+            
+            <div class="controls">
+                <button id="restartButton">🔄 НОВАЯ ИГРА</button>
+            </div>
+            
+            <div class="status" id="gameStatusText">
+                🔥 ПРОБЕЛ — ПРЫЖОК | ИГРА АКТИВНА
+            </div>
+        </div>
+    </div>
+
+    <script src="script2.js"></script>
+</body>
+</html>

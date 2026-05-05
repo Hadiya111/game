@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Star Wars: Космический шутер | Истребитель против Империи</title>
+    <link rel="stylesheet" href="style3.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="game-nav">
+            <a href="index.html">🐍 ЗМЕЙКА</a>
+            <a href="game.html">🏃‍♂️ ПАРКУР</a>
+            <a href="star.html" class="active">🚀 ЗВЁЗДНЫЕ ВОЙНЫ</a>
+        </div>
+
+        <div class="game-panel">
+            <canvas id="gameCanvas" width="900" height="600"></canvas>
+            
+            <div class="info-bar">
+                <div class="score-box">
+                    <span>🎯 СЧЁТ</span>
+                    <span id="scoreValue">0</span>
+                </div>
+                <div class="best-box">
+                    <span>🏆 РЕКОРД</span>
+                    <span id="bestValue">0</span>
+                </div>
+                <div class="lives-box">
+                    <span>❤️ ЖИЗНИ</span>
+                    <span id="livesValue">3</span>
+                </div>
+            </div>
+            
+            <div class="controls">
+                <button id="restartButton">🔄 НОВАЯ ИГРА</button>
+            </div>
+            
+            <div class="status" id="gameStatusText">
+                🚀 МЫШЬ — ДВИЖЕНИЕ | ЛКМ / ПРОБЕЛ — СТРЕЛЬБА
+            </div>
+        </div>
+    </div>
+
+    <script src="script3.js"></script>
+</body>
+</html>
